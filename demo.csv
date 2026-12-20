@@ -1,0 +1,7 @@
+build,device,android,check,status,notes
+0.2.0-alpha,Example Compact,13,START-01,pass,Menu loaded on both starts
+0.2.0-alpha,Example Compact,13,INPUT-01,fail,Second touch ignored while holding movement
+0.2.0-alpha,Example Compact,13,SAVE-01,pass,Checkpoint restored
+0.2.0-alpha,Example Wide,15,START-01,pass,Menu loaded on both starts
+0.2.0-alpha,Example Wide,15,DISPLAY-01,blocked,No landscape orientation in this demo build
+0.2.0-alpha,Example Wide,15,ERROR-01,skipped,Offline-only build
